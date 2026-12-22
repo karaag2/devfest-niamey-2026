@@ -3,7 +3,7 @@
 Page d'accueil du DevFest Niamey 2026, l'événement annuel de GDG Niamey.
 Site statique en HTML, CSS et JavaScript : **pas de build, pas de framework, pas de dépendance**.
 
-**En ligne :** https://devfest-yeah.vercel.app
+**Aperçu de la version de travail :** https://devfest-yeah.vercel.app (site pas encore publié officiellement)
 
 ![Page d'accueil du DevFest Niamey 2026](docs/apercu.webp)
 
@@ -114,4 +114,4 @@ alpha ; B03 et B07 restent sur blanc et sont fondus via `mix-blend-mode: multipl
 
 ## Statut
 
-En ligne, préparé pour l'édition de novembre 2026. Date et lieu définitifs de l'édition : [à confirmer].
+Pas encore publié ni mis à jour. Le site a été préparé pour l'édition du 29 novembre 2026 ; ses pages affichent encore le 21 novembre, une date à corriger avant publication. Lieu de l'édition : [à confirmer].
