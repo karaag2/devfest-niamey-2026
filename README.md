@@ -1,7 +1,21 @@
-# DevFest Niamey 2026 — landing page
+# DevFest Niamey 2026
 
-Page d'accueil de l'événement, en français, par et pour GDG Niamey.
-Site statique : **pas de build, pas de framework, pas de dépendance**. Ouvre `index.html`, ça marche.
+Page d'accueil du DevFest Niamey 2026, l'événement annuel de GDG Niamey.
+Site statique en HTML, CSS et JavaScript : **pas de build, pas de framework, pas de dépendance**.
+
+**En ligne :** https://devfest-yeah.vercel.app
+
+![Page d'accueil du DevFest Niamey 2026](docs/apercu.webp)
+
+## Ce que fait la page
+
+- **Programme filtrable** par parcours, compte à rebours et ajout à l'agenda (fichier `.ics`).
+- **Générateur de badge** personnalisé, dessiné dans le navigateur et exporté en PNG.
+- **Contenu piloté par un seul fichier** : une information manquante masque son bloc au lieu d'afficher un texte inventé.
+- **Pensée pour un réseau lent** : images WebP, vidéos chargées au défilement et coupées en mode économie de données.
+- **Accessible** : navigation au clavier, repères ARIA, respect de `prefers-reduced-motion`.
+
+## Organisation du code
 
 ```
 index.html          structure + contenu éditorial (titres, textes)
@@ -70,7 +84,7 @@ alpha ; B03 et B07 restent sur blanc et sont fondus via `mix-blend-mode: multipl
 
 ## Performance & accessibilité
 
-- ~0,8 Mo avant tout scroll ; les vidéos sont chargées au scroll (`IntersectionObserver`), muettes, en
+- Les vidéos sont chargées au scroll (`IntersectionObserver`), muettes, en
   boucle, `preload="none"`, mises en pause hors écran. Une seule (hero) démarre, après `load`.
 - Désactivées si `prefers-reduced-motion`, `Save-Data` ou connexion 2G, et via le bouton pause global (⏸,
   mémorisé en `localStorage`).
@@ -97,3 +111,7 @@ alpha ; B03 et B07 restent sur blanc et sont fondus via `mix-blend-mode: multipl
 - Le commentaire en haut du code source d'`index.html`.
 
 </details>
+
+## Statut
+
+En ligne, préparé pour l'édition de novembre 2026. Date et lieu définitifs de l'édition : [à confirmer].
